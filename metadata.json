@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Master",
+  "description": "A comprehensive and lightweight tracker for your IELTS preparation journey, featuring AI-powered writing and speaking evaluation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
